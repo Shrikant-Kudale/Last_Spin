@@ -1,0 +1,24 @@
+{
+  "name": "lastspin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LastSpin - replace the disk before its last spin. Drive-failure prediction workbench for data scientists.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate": "node scripts/generate-demo.mjs",
+    "train": "node scripts/train.mjs"
+  },
+  "dependencies": {
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
